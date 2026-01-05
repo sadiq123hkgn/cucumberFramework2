@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<testsuite errors="0" failures="0" name="io.cucumber.core.plugin.JUnitFormatter" skipped="0" tests="4" time="61.189">
+    <testcase classname="To test the customer login for parabank" name="Open new account for valid user" time="35.898">
+        <system-out><![CDATA[Given launch the application................................................passed
+When enter the username and password........................................passed
+And click on login button...................................................passed
+Then display account overview page..........................................passed
+And click on open account option............................................passed
+And click on open new account button........................................passed
+Then new account is created.................................................passed
+And logout the application..................................................passed
+And close the application...................................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To test the customer login for parabank" name="Login using invalid credentials" time="6.439">
+        <system-out><![CDATA[Given launch the application................................................passed
+When enter the username as "john1" and password as "demo1"..................passed
+And click on login button...................................................passed
+Then validate error message.................................................passed
+And close the application...................................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To signup for new user account" name="signup for new user account" time="9.821">
+        <system-out><![CDATA[Given launch the application................................................passed
+And user is navigating to signup page.......................................passed
+When enter first name as "Sadiq" and last name as "R".......................passed
+And enter address as "ABC", city as "Madanapalli", state as "Andhra pradesh" and zip code as "517325".passed
+And enter phone number as "9999999999"......................................passed
+And enter SSN as "12345678".................................................passed
+And enter username as "sadiq1234",Password as "sadiq123" and confirm password as "sadiq123".passed
+And clik on register button.................................................passed
+Then validate succesful registration message................................passed
+And logout the application..................................................passed
+And close the application...................................................passed
+]]></system-out>
+    </testcase>
+    <testcase classname="To signup for new user account" name="signup for new user account 2" time="8.473">
+        <system-out><![CDATA[Given launch the application................................................passed
+And user is navigating to signup page.......................................passed
+When enter first name as "Anand" and last name as "R".......................passed
+And enter address as "ABC", city as "Madanapalli", state as "Andhra pradesh" and zip code as "517325".passed
+And enter phone number as "9999999998"......................................passed
+And enter SSN as "123456"...................................................passed
+And enter username as "anand1234",Password as "anand123" and confirm password as "anand123".passed
+And clik on register button.................................................passed
+Then validate succesful registration message................................passed
+And logout the application..................................................passed
+And close the application...................................................passed
+]]></system-out>
+    </testcase>
+</testsuite>
